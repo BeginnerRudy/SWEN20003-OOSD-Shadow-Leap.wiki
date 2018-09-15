@@ -8,3 +8,4 @@ _**Timeline**_
 2. Find it helpful but time-consuming to do design before coding.
 
 _**Summary**_
+1. Hope starting coding today
