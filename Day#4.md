@@ -6,5 +6,7 @@
 3. Create the Tile objects
 4. Render the Tile objects
 5. Starts to implement Solidable interface of Tree
+6. Enable the solidable interface for Tree
 
 ## Summary
+1. copy constructor
