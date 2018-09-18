@@ -11,3 +11,13 @@ When you have doubt and confusions about this projects, go to places listed as f
 
 # JavaDoc Tutorial
 https://www.tutorialspoint.com/java/java_documentation.htm
+
+# Process of steps
+1. create a static method for reading and creating level
+2. make tree tile solid
+3. improve lives
+4. improve player
+5. realize next level when player finish current level
+6. make water killable
+7. make player lose life if contact with water Tile
+8. make game over if player has negative life
