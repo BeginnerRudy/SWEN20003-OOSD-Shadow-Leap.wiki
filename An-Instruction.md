@@ -15,9 +15,12 @@ https://www.tutorialspoint.com/java/java_documentation.htm
 # Process of steps
 (done)1. create a static method for reading and creating level
 (done)2. make tree tile solid
-3. improve lives
-4. improve player
-5. realize next level when player finish current level
-6. make water killable
-7. make player lose life if contact with water Tile
-8. make game over if player has negative life
+(done)3. improve lives
+(done)4. improve player
+(done)5. realize next level when player finish current level
+(done)6. make water killable
+(done)7. make player lose life if contact with water Tile
+(done)8. make game over if player has negative life
+9. build Vehicles
+10. build Ridable Vehicles
+11. build Extra Life
